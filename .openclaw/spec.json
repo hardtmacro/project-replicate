@@ -1,0 +1,26 @@
+{
+  "project_name": "project-replicate",
+  "description": "Crawl maxroom.co, analyze feedback, create a build prompt with issues fixed and feedback incorporated, then deploy the rebuilt site",
+  "features": [
+    "Crawl maxroom.co website content",
+    "List all feedback and issues found",
+    "Create a comprehensive build prompt fixing identified issues",
+    "Build site from scratch with fixes incorporated",
+    "Deploy and provide live link"
+  ],
+  "is_update": false,
+  "existing_project": null,
+  "design_notes": "Landing page for 'Idea to Video in Minutes' service - currently has abstract philosophical content without clear CTAs or navigation. Rebuild should include clear value proposition, proper navigation, visible CTAs, and improved content hierarchy",
+  "has_dynamic_features": false,
+  "stack_tags": [
+    "nextjs",
+    "tailwind",
+    "typescript",
+    "framer-motion"
+  ],
+  "reference_urls": [
+    "http://maxroom.co",
+    "https://maxroom.co"
+  ],
+  "reference_content": "## Reference: http://maxroom.co\n**Title:** Maxroom - Idea to Video in Minutes\n**Headings:** Idea to Video in Minutes\n**Navigation / CTAs:** None\n**Content:**\n- Building isn't enough, find what truly attracts\n- Ultimate Escape from Complexity\n- Journey through reality's unfolding\n- Dynamic trust is built, not forced\n- How safe spaces spark wild innovation\n- The Secret Pull of True Expertise\n- Motivate Teams with Vision, Not Demands\n- Dynamic Systems Reward the Subtle\n- Dynamic systems reward effortless mastery\n- The Art of Achieving Without Force\n- Constraints spark creative brilliance\n- Shaping tomorrow, one choice at a time.\n- Release only when excellence is achieved\n- Simplify & Isolate for Maximum Impact\n- Prediction reads, design draws it\n\n## Reference: https://maxroom.co\n**Title:** Maxroom - Idea to Video in Minutes\n**Headings:** Idea to Video in Minutes\n**Navigation / CTAs:** None\n**Content:**\n- Building isn't enough, find what truly attracts\n- Ultimate Escape from Complexity\n- Journey through reality's unfolding\n- Dynamic trust is built, not forced\n- How safe spaces spark wild innovation\n- The Secret Pull of True Expertise\n- Motivate Teams with Vision, Not Demands\n- Dynamic Systems Reward the Subtle\n- Dynamic systems reward effortless mastery\n- The Art of Achieving Without Force\n- Constraints spark creative brilliance\n- Shaping tomorrow, one choice at a time.\n- Release only when excellence is achieved\n- Simplify & Isolate for Maximum Impact\n- Prediction reads, design draws it"
+}
